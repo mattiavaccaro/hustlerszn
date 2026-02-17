@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hustler SZN</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: black;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* HEADER IMAGE */
+.header {
+    width: 100%;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.header img {
+    width: 70%; /* leggermente ridotto */
+    max-width: 450px;
+}
+
+/* VIDEO CONTAINER */
+.video-container {
+    margin-top: 40px;
+    width: 90%;
+    max-width: 400px;
+    aspect-ratio: 9 / 16;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* MANIFESTO TEXT */
+.manifesto {
+    margin-top: 40px;
+    text-align: center;
+    color: #b8860b; /* giallo scuro */
+    font-weight: bold;
+    font-size: 22px; /* più grande */
+    line-height: 1.8; /* più aria */
+    letter-spacing: 1px;
+}
+
+/* BUTTON */
+.button {
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.button a {
+    text-decoration: none;
+    background-color: #c00000; /* rosso */
+    color: white;
+    padding: 16px 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.button a:hover {
+    background-color: #900000;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <img src="header.png" alt="Hustler Header">
+</div>
+
+<div class="video-container">
+    <video controls autoplay muted playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="manifesto">
+    NON DA MILANO, NON DA ROMA,<br>
+    DA QUI, A TE LA SCELTA.
+</div>
+
+<div class="button">
+    <a href="https://www.instagram.com/hustler_szn/" target="_blank">
+        HUSTLERSZN - JOIN US
+    </a>
+</div>
+
+</body>
+</html>
